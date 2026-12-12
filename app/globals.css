@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --background: #e8f3fc;
+  --foreground: #0f172a;
+}
+
+body {
+  background: linear-gradient(135deg, #f0f7ff 0%, #dbeafe 50%, #bae6fd 100%);
+  background-attachment: fixed;
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.islamic-entry-bg {
+  background: transparent;
+}
